@@ -18,16 +18,11 @@ Description: Confirm that the CI pipeline in Azure DevOps runs successfully. Cod
 
 4. Verifying Continuous Deployment (CD) Success in Azure DevOps and deploying Dacpac to Azure SQL Server. <br>
 Description: Confirm the successful execution of the CD pipeline in Azure DevOps.
-
-
-
-
-6. Validating Deployment
-Description: Authenticate the deployment with an Azure SQL query. <br>
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/fe91c4f6-6a23-477c-a18d-8fa94e731d64)
-
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/eba6cada-958e-4e14-9dbe-578de9debd88)
 
+5. Validating Deployment
+Description: Authenticate the deployment with an Azure SQL query. <br>
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/b1702d45-e53d-4301-9f3d-4f34a1c6716c)
 
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/d2fe895f-cb6c-41e3-9915-c1108ed9b783)
