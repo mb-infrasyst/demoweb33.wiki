@@ -1,7 +1,7 @@
 Welcome to the demoweb33 wiki!
 
-Introduction:
-Blah blah blah
+Introduction: <br>
+This project encompasses the development and deployment of a web application using Azure DevOps, with a focus on security and best practices for managing sensitive data. The application is hosted on Azure Web App Service and utilizes Azure SQL Server for database operations. A cornerstone of the project is the integration of Azure Key Vault for secure handling of connection strings and other sensitive configurations.
 
 1. Code Preparation in Visual Studio 2022 <br>
 Description: Begin by writing and editing your >Net Core Web App in Visual Studio.
