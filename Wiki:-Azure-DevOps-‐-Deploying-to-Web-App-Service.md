@@ -18,5 +18,9 @@ Welcome to the demoweb33 wiki!
 
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/e4ae75b2-f896-46b0-8b65-7cbd2111a4d7)
 
+![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/be3733a3-e7ae-423b-a860-ff112ad68ffe)
+
+![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/4a863cd6-d043-4a16-bf20-cd5833bf2c34)
+
 
 
