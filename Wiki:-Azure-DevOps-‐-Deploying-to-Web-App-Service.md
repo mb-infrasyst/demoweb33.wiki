@@ -16,7 +16,7 @@ Description: Confirm that the CI pipeline in Azure DevOps runs successfully. Cod
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/182c7fd8-bd78-4527-9b55-80fde46d1893)
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/97a158e9-738e-4f2f-a116-f351360040ac)
 
-4. Verifying Continuous Deployment (CD) Success in Azure DevOps and deploying Dacpac to Azure SQL Server. <br>
+4. Verifying Continuous Deployment (CD) Success in Azure DevOps and deploying WebApp to App Service. <br>
 Description: Confirm the successful execution of the CD pipeline in Azure DevOps.
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/fe91c4f6-6a23-477c-a18d-8fa94e731d64)
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/eba6cada-958e-4e14-9dbe-578de9debd88)
