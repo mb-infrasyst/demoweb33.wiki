@@ -34,7 +34,8 @@ Description: Validate data in Employees table with an Azure SQL query. <br>
 
 7. Validating Web App <br>
 Description: Validate that Web App is online with correct data showing from the database.
-![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/4a863cd6-d043-4a16-bf20-cd5833bf2c34)
+![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/0ea49a25-930d-4cb3-a835-b9acc7e26db7)
+
 
 Conclusion <br>
 This comprehensive guide demonstrates the process for deploying an .Net Core Web App with integration with SQL Server, highlighting the effective use of Azure DevOps for automation and reliability.
