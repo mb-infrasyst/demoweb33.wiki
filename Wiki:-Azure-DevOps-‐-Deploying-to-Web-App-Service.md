@@ -3,8 +3,8 @@ Welcome to the demoweb33 wiki!
 Introduction:
 Blah blah blah
 
-1. Code Preparation in Visual Studio Code <br>
-Description: Begin by writing and editing your database table in Visual Studio Code. Added TestColumn3 to Customer table.
+1. Code Preparation in Visual Studio 2022 <br>
+Description: Begin by writing and editing your >Net Core Web App in Visual Studio.
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/0c2fd18d-482d-4cf8-a329-cc2d2544fee8)
 
 2. Pushing Code to GitHub <br>
