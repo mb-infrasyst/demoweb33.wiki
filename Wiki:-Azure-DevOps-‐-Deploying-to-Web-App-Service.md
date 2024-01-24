@@ -24,10 +24,8 @@ Description: Confirm the successful execution of the CD pipeline in Azure DevOps
 5. Validating Deployment <br>
 Description: Review Azure Web App configuration with the use of Key Vault to store SQL Connection string and Managed Identity configuration.
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/b1702d45-e53d-4301-9f3d-4f34a1c6716c)
-
-![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/d2fe895f-cb6c-41e3-9915-c1108ed9b783)
-
-![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/e4ae75b2-f896-46b0-8b65-7cbd2111a4d7)
+&nbsp;&nbsp;&nbsp;&nbsp;![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/d2fe895f-cb6c-41e3-9915-c1108ed9b783)
+&nbsp;&nbsp;&nbsp;&nbsp;![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/e4ae75b2-f896-46b0-8b65-7cbd2111a4d7)
 
 
 sql
