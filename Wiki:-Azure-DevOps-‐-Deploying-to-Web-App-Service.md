@@ -14,10 +14,13 @@ Description: After editing, push your code to a GitHub repository.
 3. Verifying Continuous Integration (CI) Success in Azure DevOps <br>
 Description: Confirm that the CI pipeline in Azure DevOps runs successfully. Code is scanned for secrets using GitGuardian and Mend Bolt extension for security vulnerabilities.
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/182c7fd8-bd78-4527-9b55-80fde46d1893)
+![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/97a158e9-738e-4f2f-a116-f351360040ac)
 
 4. Verifying Continuous Deployment (CD) Success in Azure DevOps and deploying Dacpac to Azure SQL Server. <br>
 Description: Confirm the successful execution of the CD pipeline in Azure DevOps.
-![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/97a158e9-738e-4f2f-a116-f351360040ac)
+
+
+
 
 6. Validating Deployment
 Description: Authenticate the deployment with an Azure SQL query. <br>
