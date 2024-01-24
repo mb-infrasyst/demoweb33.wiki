@@ -38,6 +38,3 @@ Description: Validate that Web App is online with correct data showing from the 
 Conclusion <br>
 This comprehensive guide demonstrates the process for deploying an .Net Core Web App with integration with SQL Server, highlighting the effective use of Azure DevOps for automation and reliability.
 
-This POC is base on the following tutorial: <br>
-https://medium.com/@sumindaniro/use-azure-devops-to-deploy-an-azure-sql-database-2c79570829cf
-
