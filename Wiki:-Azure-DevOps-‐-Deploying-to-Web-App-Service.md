@@ -1,13 +1,26 @@
 Welcome to the demoweb33 wiki!
 
+Introduction:
+Blah blah blah
+
+1. Code Preparation in Visual Studio Code <br>
+Description: Begin by writing and editing your database table in Visual Studio Code. Added TestColumn3 to Customer table.
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/0c2fd18d-482d-4cf8-a329-cc2d2544fee8)
 
+2. Pushing Code to GitHub <br>
+Description: After editing, push your code to a GitHub repository.
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/9dd87e7f-da9e-4c6b-9f14-a30b92f6b3ad)
 
+3. Verifying Continuous Integration (CI) Success in Azure DevOps <br>
+Description: Confirm that the CI pipeline in Azure DevOps runs successfully. Code is scanned for secrets using GitGuardian and Mend Bolt extension for security vulnerabilities.
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/182c7fd8-bd78-4527-9b55-80fde46d1893)
 
+4. Verifying Continuous Deployment (CD) Success in Azure DevOps and deploying Dacpac to Azure SQL Server. <br>
+Description: Confirm the successful execution of the CD pipeline in Azure DevOps.
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/97a158e9-738e-4f2f-a116-f351360040ac)
 
+6. Validating Deployment
+Description: Authenticate the deployment with an Azure SQL query. <br>
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/fe91c4f6-6a23-477c-a18d-8fa94e731d64)
 
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/eba6cada-958e-4e14-9dbe-578de9debd88)
@@ -22,5 +35,9 @@ Welcome to the demoweb33 wiki!
 
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/4a863cd6-d043-4a16-bf20-cd5833bf2c34)
 
+Conclusion <br>
+This comprehensive guide demonstrates the process for deploying an Azure SQL Database, highlighting the effective use of Azure DevOps for automation and reliability.
 
+This POC is base on the following tutorial: <br>
+https://medium.com/@sumindaniro/use-azure-devops-to-deploy-an-azure-sql-database-2c79570829cf
 
