@@ -27,18 +27,16 @@ Description: Review Azure Web App configuration with the use of Key Vault to sto
 &nbsp;&nbsp;&nbsp;&nbsp;![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/d2fe895f-cb6c-41e3-9915-c1108ed9b783)
 &nbsp;&nbsp;&nbsp;&nbsp;![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/e4ae75b2-f896-46b0-8b65-7cbd2111a4d7)
 
-
 6. Validating SQL Data <br>
 Description: Validate data in Employees table with an Azure SQL query. <br>
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/be3733a3-e7ae-423b-a860-ff112ad68ffe)
-
 
 7. Validating Web App <br>
 Description: Validate that Web App is online with correct data showing from the database.
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/4a863cd6-d043-4a16-bf20-cd5833bf2c34)
 
 Conclusion <br>
-This comprehensive guide demonstrates the process for deploying an Azure SQL Database, highlighting the effective use of Azure DevOps for automation and reliability.
+This comprehensive guide demonstrates the process for deploying an .Net Core Web App with integration with SQL Server, highlighting the effective use of Azure DevOps for automation and reliability.
 
 This POC is base on the following tutorial: <br>
 https://medium.com/@sumindaniro/use-azure-devops-to-deploy-an-azure-sql-database-2c79570829cf
