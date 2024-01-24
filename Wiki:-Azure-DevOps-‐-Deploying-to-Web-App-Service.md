@@ -28,11 +28,13 @@ Description: Review Azure Web App configuration with the use of Key Vault to sto
 &nbsp;&nbsp;&nbsp;&nbsp;![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/e4ae75b2-f896-46b0-8b65-7cbd2111a4d7)
 
 
-sql
+6. Validating SQL Data
+Description: Validate data in Employees table with an Azure SQL query. <br>
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/be3733a3-e7ae-423b-a860-ff112ad68ffe)
 
 
-web app page
+7. Validating Web App
+Description: Validate that Web App is online with correct data showing from the database. <br>
 ![image](https://github.com/mb-infrasyst/demoweb33/assets/45152194/4a863cd6-d043-4a16-bf20-cd5833bf2c34)
 
 Conclusion <br>
